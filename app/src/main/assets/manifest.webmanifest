@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "HumTone Studio",
+  "short_name": "HumTone",
+  "description": "Mobile humming, MIDI editing and virtual instrument workstation",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d111b",
+  "theme_color": "#0d111b",
+  "categories": [
+    "music",
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
